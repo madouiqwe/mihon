@@ -411,7 +411,7 @@ private fun TranslatedPageContent(
             }
         }
 
-        if (editingBubble == null && !state.saving && state.bubbles.isNotEmpty()) {
+        if (editingBubble == null && !state.saving) {
             Surface(
                 modifier = Modifier
                     .align(Alignment.TopStart)
@@ -422,7 +422,13 @@ private fun TranslatedPageContent(
                 tonalElevation = 4.dp,
             ) {
                 Text(
-                    text = stringResource(MR.strings.translation_bubble_hint),
+                    text = stringResource(
+                        if (state.bubbles.isNotEmpty()) {
+                            MR.strings.translation_bubble_hint
+                        } else {
+                            MR.strings.translation_no_bubbles
+                        },
+                    ),
                     style = MaterialTheme.typography.labelSmall,
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
                 )

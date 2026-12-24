@@ -67,6 +67,7 @@ The format is a modified version of [Keep a Changelog](https://keepachangelog.co
 ### Fixed
 - Drop cached translated pages when the translation pipeline version changes, so new builds show the updated output instead of stale pages
 - Fix Arabic translation text in bubbles showing up broken, duplicated, or partially erased, and stop scan credits from being translated
+- Leave pages with no text untouched instead of showing a translation error
 - Fix extension settings showing duplicate entries after the app is restored from the background ([@AntsyLich](https://github.com/AntsyLich))
 - Fix online pages sometimes never loading after jumping away and back while they downloaded ([@wwww-wwww](https://github.com/wwww-wwww), [@AntsyLich](https://github.com/AntsyLich))
 - Fix online chapters downloading from their first page instead of the page they open on ([@wwww-wwww](https://github.com/wwww-wwww), [@AntsyLich](https://github.com/AntsyLich))

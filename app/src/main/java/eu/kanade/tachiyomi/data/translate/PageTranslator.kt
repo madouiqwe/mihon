@@ -104,9 +104,9 @@ object PageTranslator {
             recognizers
         }
         val recognised = recognise(source, appContext, ocrEngine)
-        // An empty result would come back as the untouched page, which reads as
-        // "nothing happened" — surface it instead.
-        require(recognised.isNotEmpty()) { "no text detected on this page" }
+        // Art-only panels are normal in webtoons; hand back the page untouched
+        // instead of failing the whole page.
+        if (recognised.isEmpty()) return@withContext source to emptyList()
         // Re-encoding a page that was not downscaled would only add a JPEG
         // generation and tens of milliseconds; the native core reads the
         // original bytes directly.
