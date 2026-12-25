@@ -65,6 +65,7 @@ The format is a modified version of [Keep a Changelog](https://keepachangelog.co
 - Remove the "Refresh library covers" advanced setting, since a library update with "Automatically refresh metadata" turned on does the same ([@AntsyLich](https://github.com/AntsyLich))
 
 ### Fixed
+- Merge OCR-split boxes that sit inside a detected speech bubble, so the whole bubble is cleaned and lettered once
 - Cover coloured speech bubbles and fragmented OCR text more completely, so fewer English words or mismatched boxes remain on translated pages
 - Drop cached translated pages when the translation pipeline version changes, so new builds show the updated output instead of stale pages
 - Fix Arabic translation text in bubbles showing up broken, duplicated, or partially erased, or as scattered words, and keep garbled OCR noise and scan credits from being translated
