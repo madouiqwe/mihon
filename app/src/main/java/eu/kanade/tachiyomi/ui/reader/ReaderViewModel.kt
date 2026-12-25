@@ -1489,4 +1489,4 @@ private const val TRANSLATIONS_IN_MEMORY = 3
 
 // Bumped whenever the native translation pipeline changes so stale cached
 // pages are dropped.
-private const val TRANSLATION_CACHE_VERSION = 7
+private const val TRANSLATION_CACHE_VERSION = 8
